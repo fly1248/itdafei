@@ -5,7 +5,7 @@
 site_name: 大飞的个人技术博客站
 site_description: 记录技术学习与实践的个人博客
 site_author: 大飞|Frank
-site_url: https://feisite.cn  # 替换为你的自定义域名
+site_url: https://feisite.cn/zh-cn/latest/  # 替换为你的自定义域名
 
 nav:
   - Home: index.md
