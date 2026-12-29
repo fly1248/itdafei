@@ -1,0 +1,6 @@
+# Python 缓存（MkDocs 加载 hook 时生成）
+__pycache__/
+*.py[cod]
+
+# 本地 MkDocs 构建输出
+site/

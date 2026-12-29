@@ -7,10 +7,48 @@ site_description: 记录技术学习与实践的个人博客
 site_author: 大飞|Frank
 site_url: https://feisite.cn/zh-cn/latest/  # 替换为你的自定义域名
 
-nav:
-  - Home: index.md
-  - AboutMe: AboutMe.md
-  - DataDomain: DataDomain.md
+# 自动索引 hook：扫描 docs/<板块>/<分类>/*.md，
+# 自动生成分类页（内存中）、首页目录和全站导航（不再手写 nav）
+hooks:
+  - hooks/auto_index.py
+
+# 自动索引的可选排序提示（不是准入清单）：
+# - 只决定显示顺序；未列出的板块/分类仍会自动发现，并排在已列出的之后（按名称）
+# - 不存在的目录会被忽略；空板块/空目录不会显示；分类页 index.md 可单独存在
+# - 这里预先写入规划中的板块/分类，方便以后新增文章时保持顺序
+extra:
+  auto_index:
+    order:
+      数据保护:
+        - VMware虚拟机备份
+        - Hyper-V虚拟机备份
+        - Windows系统备份
+        - NDMP
+        - DataDomain
+      Linux系统:
+        - Linux文件系统操作
+        - Linux进程管理
+        - Linux网络
+      Windows系统:
+        - AD域服务
+        - 驱动程序
+        - 事件查看
+      虚拟化:
+        - VMware
+        - KVM
+      云计算: []
+      IT服务与管理:
+        - ITIL
+        - IT管理员
+        - 技术支持
+        - 职场思考
+        - AIOps
+      AI: []
+      阅读与思考:
+        - 高效能人士的七个习惯
+        - 凤凰项目
+        - 刻意练习
+        - 混乱
 
 # theme: readthedocs
 theme:
